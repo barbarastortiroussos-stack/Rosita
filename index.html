@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rosita — Ecossistema Subliminal & Ritual</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="celestial-bg" aria-hidden="true"></div>
+
+  <header class="hero">
+    <div class="container">
+      <div class="emblem">
+        <span>☾</span>
+        <span class="rose-divider">✦</span>
+        <span>☀</span>
+      </div>
+      <h1 class="brand-title">Rosita</h1>
+      <p class="subtitle">Arquitetura sonora, subliminais autorais e ferramentas de foco e intenção.</p>
+      <div class="hero-actions">
+        <a href="#catalogo" class="btn btn-primary">Explorar Subliminais</a>
+        <a href="#grimorio" class="btn btn-outline">Abrir Grimório</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- PLAYER COM LOOP & TIMER -->
+    <section class="player-bar" id="playerSection">
+      <div class="player-info">
+        <span class="tag">Santuário Sonoro</span>
+        <h2 id="currentTrackTitle">Selecione uma faixa abaixo</h2>
+        <p id="currentTrackDesc">Frequências limpas com repetição contínua e temporizador de sono.</p>
+      </div>
+
+      <div class="player-controls">
+        <button id="playPauseBtn" class="btn btn-primary" disabled>▶ Tocar</button>
+        <button id="loopBtn" class="btn btn-outline active" title="Repetição contínua">↻ Loop: Ativo</button>
+        
+        <div class="timer-group">
+          <label for="sleepTimer">Timer:</label>
+          <select id="sleepTimer">
+            <option value="0">Sem limite</option>
+            <option value="15">15 min</option>
+            <option value="30">30 min</option>
+            <option value="60">60 min</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="volume-row">
+        <span>Volume</span>
+        <input type="range" id="volumeSlider" min="0" max="1" step="0.05" value="0.6" />
+        <span id="timerDisplay" class="timer-status"></span>
+      </div>
+    </section>
+
+    <!-- CATÁLOGO DE SUBLIMINAIS -->
+    <section id="catalogo" class="section">
+      <div class="section-header">
+        <h2>Catálogo de Validação (Acesso Livre)</h2>
+        <p>Clique em uma faixa para iniciar o áudio ou inspecionar o script de afirmações.</p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="card">
+          <div class="card-top">
+            <span class="card-symbol">🥀</span>
+            <span class="badge">Foco & Disciplina</span>
+          </div>
+          <h3>Clareza de Espelho</h3>
+          <p>Silenciamento mental, concentração profunda para estudos e execução sem distrações.</p>
+          <div class="card-actions">
+            <button class="btn btn-primary select-track" 
+              data-title="Clareza de Espelho" 
+              data-desc="Foco profundo e silêncio mental • 432Hz + Camada Subliminal"
+              data-freq="216">
+              Ouvir Faixa
+            </button>
+            <button class="btn btn-ghost open-script" 
+              data-title="Clareza de Espelho"
+              data-script="• Minha mente permanece calma, lúcida e direcionada ao que escolho construir.&#10;• Absorvo conhecimento com facilidade e transformo estudo em prática.&#10;• Libero ruídos externos e mantenho minha energia protegida.">
+              Ler Script
+            </button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="card-symbol">☾</span>
+            <span class="badge">Autoestima & Presença</span>
+          </div>
+          <h3>Vinho & Veludo</h3>
+          <p>Magnetismo silencioso, postura firme, amor-próprio e reconstrução interna.</p>
+          <div class="card-actions">
+            <button class="btn btn-primary select-track" 
+              data-title="Vinho & Veludo" 
+              data-desc="Presença magnética e autoestima • 528Hz + Camada Subliminal"
+              data-freq="264">
+              Ouvir Faixa
+            </button>
+            <button class="btn btn-ghost open-script" 
+              data-title="Vinho & Veludo"
+              data-script="• Reconheço meu próprio valor sem precisar de validação externa.&#10;• Minha presença transmite serenidade, respeito e magnetismo natural.&#10;• Honro meus limites e escolho apenas o que eleva minha energia.">
+              Ler Script
+            </button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="card-symbol">☀</span>
+            <span class="badge">Prosperidade & Visão</span>
+          </div>
+          <h3>Arquitetura Dourada</h3>
+          <p>Mentalidade estratégica, criatividade para projetos digitais e independência.</p>
+          <div class="card-actions">
+            <button class="btn btn-primary select-track" 
+              data-title="Arquitetura Dourada" 
+              data-desc="Visão estratégica e criação • 639Hz + Camada Subliminal"
+              data-freq="320">
+              Ouvir Faixa
+            </button>
+            <button class="btn btn-ghost open-script" 
+              data-title="Arquitetura Dourada"
+              data-script="• Minhas ideias ganham forma concreta através da minha consistência diária.&#10;• Construo ativos digitais valiosos com inteligência e paciência.&#10;• Sou capaz de aprender qualquer habilidade técnica que eu decidir dominar.">
+              Ler Script
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- FERRAMENTAS: GRIMÓRIO & CONSISTÊNCIA -->
+    <section id="grimorio" class="section two-col">
+      <div class="panel">
+        <span class="tag">Ferramenta Local</span>
+        <h2>Grimório de Intenção</h2>
+        <p class="panel-sub">Suas anotações ficam salvas apenas no seu navegador.</p>
+        <textarea id="journalInput" rows="6" placeholder="Escreva sua intenção, afirmação ou foco do dia enquanto ouve..."></textarea>
+        <div class="panel-footer">
+          <span id="saveStatus" class="status-text">Salvo automaticamente</span>
+          <button id="clearJournal" class="btn btn-ghost">Limpar</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <span class="tag">Ritual de 21 Dias</span>
+        <h2>Rastreador de Consistência</h2>
+        <p class="panel-sub">Marque cada dia em que você manteve sua prática ou estudo.</p>
+        <div id="daysGrid" class="days-grid"></div>
+        <div class="panel-footer">
+          <span id="streakCount" class="status-text">0 de 21 dias concluídos</span>
+          <button id="resetDays" class="btn btn-ghost">Reiniciar ciclo</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Rosita © 2026 — Ecossistema em fase de validação gratuita.</p>
+    </div>
+  </footer>
+
+  <!-- MODAL DO SCRIPT -->
+  <div id="scriptModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <button id="closeModal" class="close-btn" aria-label="Fechar">×</button>
+      <span class="tag">Transparência Sonora</span>
+      <h3 id="modalTitle">Afirmações</h3>
+      <pre id="modalBody" class="script-text"></pre>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
